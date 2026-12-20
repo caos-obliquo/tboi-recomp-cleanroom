@@ -1,5 +1,11 @@
 # tboi-recomp
 
+> **🚫 UNMAINTAINED / DROPPED — moved to [`caos-obliquo/tboi-recomp`](https://github.com/caos-obliquo/tboi-recomp).**
+> This repository is no longer maintained and is kept only as a historical
+> archive. Active development — the Android arm64 recompilation of
+> Repentance+ — now lives in the maintained project
+> [`caos-obliquo/tboi-recomp`](https://github.com/caos-obliquo/tboi-recomp).
+
 > ⚠️ !! WARNING !! ⚠️
 > **THE MOST AI-SLOP SHIT YOU HAVE EVER SEEN**
 >
@@ -15,8 +21,11 @@ Decided 2026-12-19. The active direction is now a **private/local, BO2-mac-style
 recompilation** of the owner's own Steam `isaac-ng.exe` to Android arm64. The
 plan is [docs/static-recomp-plan.md](docs/static-recomp-plan.md).
 
-- **Parked:** the clean-room playable-slice engine in this repository is
-  **parked** as a fallback/reference. Its M0–M4 plan is historical.
+- **Unmaintained / dropped:** this repository is no longer maintained and the
+  clean-room playable-slice engine is dropped. Active development continues in
+  the maintained project
+  [`caos-obliquo/tboi-recomp`](https://github.com/caos-obliquo/tboi-recomp).
+  Its M0–M4 plan is historical.
 - **Hard boundary:** this public repository remains **GPL-3.0-only clean-room**.
   No Nicalis-derived code, assets, game data, decompiled/lifted IR, or
   recompiled output may be added or pushed here. Static-recompilation work and
